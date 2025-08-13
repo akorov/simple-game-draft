@@ -1,0 +1,165 @@
+{
+	"drafts": [
+		{
+			"id": 1,
+			"name": "NG Infantry Free Kurt",
+			"comment": "NG units with Extras, Kurt added",
+			"pools": [
+				{
+					"pool_id": 6,
+					"default_count": 15,
+					"free_draftees": [ 3 ]
+				}
+			]
+		},
+		{
+			"id": 2,
+			"name": "NG Infantry Free Kurt/Imca/Riela",
+			"comment": "NG units with Extras, Kurt/Imca/Riela added",
+			"pools": [
+				{
+					"pool_id": 7,
+					"default_count": 15,
+					"free_draftees": [ 3,1,6 ]
+				}
+			]
+		},
+		{
+			"id": 3,
+			"name": "NG Infantry Free Kurt 2 Classes",
+			"comment": "NG units with Extras, Kurt added, 2 Classes",
+			"pools": [
+				{
+					"pool_id": 6,
+					"default_count": 15,
+					"free_draftees": [ 3 ],
+					"subpools": [
+						{ "pool_id": 1004, "count": 2 }
+					]
+				}
+			]
+		},
+		{
+			"id": 4,
+			"name": "NG Infantry Free Kurt/Imca/Riela 2 Classes",
+			"comment": "NG units with Extras, Kurt/Imca/Riela added, 2 Classes",
+			"pools": [
+				{
+					"pool_id": 7,
+					"default_count": 15,
+					"free_draftees": [ 3,1,6 ],
+					"subpools": [
+						{ "pool_id": 1004, "count": 2 }
+					]
+				}
+			]
+		},
+		{
+			"id": 5,
+			"name": "NG Infantry Free Kurt Draft Frames",
+			"comment": "NG units with Extras, Kurt added, Tank/APC frames pooled",
+			"pools": [
+				{
+					"pool_id": 6,
+					"default_count": 15,
+					"free_draftees": [ 3 ]
+				},
+				{
+					"pool_id": 1102,
+					"default_count": 4
+				}
+			]
+		},
+		{
+			"id": 6,
+			"name": "NG Infantry Free Kurt 2 Classes Double Frames",
+			"comment": "NG units with Extras, Kurt added, 2 classes, Tank/APC separate",
+			"pools": [
+				{
+					"pool_id": 6,
+					"default_count": 15,
+					"free_draftees": [ 3 ],
+					"subpools": [
+						{ "pool_id": 1004, "count": 2 }
+					]
+				},
+				{
+					"pool_id": 1103,
+					"default_count": 2
+				},
+				{
+					"pool_id": 1104,
+					"default_count": 2
+				}
+			]
+		},
+		{
+			"id": 100,
+			"name": "NG Infantry Unrestricted",
+			"comment": "NG units (with DLC/extras), no restrictions",
+			"pools": [
+				{
+					"pool_id": 2,
+					"default_count": 15
+				}
+			]
+		},
+		{
+			"id": 101,
+			"name": "NG Infantry 2 Classes",
+			"comment": "NG units (with DLC/extras), 2 classes for each unit",
+			"pools": [
+				{
+					"pool_id": 2,
+					"default_count": 15,
+					"subpools": [
+						{ "pool_id": 1004, "count": 2 }
+					]
+				}
+			]
+		},
+		{
+			"id": 102,
+			"name": "NG Nameless Unrestricted",
+			"comment": "NG units without Extra/DLC, no restrictions",
+			"pools": [
+				{
+					"pool_id": 3,
+					"default_count": 10
+				}
+			]
+		},
+        {
+			"id": 105,
+			"name": "Reverse Class draft",
+			"comment": "For each class, draft 4 characters that are allowed to change into this class",
+			"pools": [
+				{
+					"pool_id": 1004,
+					"default_count": 8,
+					"subpools": [
+						{ "pool_id": 2, "count": 4 }
+					]
+				}
+			]
+		},
+		{
+			"id": 999,
+			"name": "Unrestricted 1 Class Draft Frames",
+			"comment": "Playability not guaranteed",
+			"pools": [
+				{
+					"pool_id": 1,
+					"default_count": 15,
+					"subpools": [
+						{ "pool_id": 1004, "count": 1 }
+					]
+				},
+				{
+					"pool_id": 1101,
+					"default_count": 2
+				}
+			]
+		}
+	]
+}
